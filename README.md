@@ -1,1 +1,1 @@
-# uji-coba
+MK KECERDASAN BUATAN
